@@ -1,0 +1,37 @@
+
+========================================
+ STOCK MARKET DATA ANALYSIS REPORT
+========================================
+
+1. Highest Closing Price:
+196.07310485839844
+
+2. Lowest Closing Price:
+123.04681396484376
+
+3. Average Closing Price:
+170.3514162902832
+
+4. Average Daily Return:
+0.0018349270565691505
+
+5. Stock Volatility:
+0.01257004570943031
+
+========================================
+ ANALYSIS INSIGHTS
+========================================
+
+- The stock showed fluctuations over the selected period.
+
+- Moving average analysis indicated overall trend behavior.
+
+- Volatility analysis helped estimate investment risk.
+
+- Positive daily returns indicate potential growth periods.
+
+- This analysis can support investment research and market tracking.
+
+========================================
+ END OF REPORT
+========================================
